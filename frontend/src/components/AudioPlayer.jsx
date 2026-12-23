@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { Volume2, Play, Pause, Download, Loader2 } from 'lucide-react';
 
-const API_BASE = 'http://localhost:8000/api';
+const API_BASE = `${(import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/+$/, '')}/api`;
 
 const AudioPlayer = ({ codeSnippet, language }) => {
     const [isPlaying, setIsPlaying] = useState(false);

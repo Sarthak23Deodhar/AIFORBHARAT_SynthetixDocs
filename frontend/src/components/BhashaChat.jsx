@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { fetchWithFallback } from '../mockData';
 import { t } from '../utils/translations';
 
-const API_BASE = 'https://ihm3s4vc87.execute-api.us-east-1.amazonaws.com/dev/api';
+const API_BASE = `${(import.meta.env.VITE_API_URL || 'http://localhost:8000').replace(/\/+$/, '')}/api`;
 
 const LANGUAGE_NAMES = {
     'en': 'English', 'hi': 'हिंदी', 'mr': 'मराठी',
